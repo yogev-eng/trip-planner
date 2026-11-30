@@ -22,19 +22,31 @@ It works best for families with kids, multi-family groups and RV trips. For a si
 
 Works on every plan, including Free.
 
-1. Download **[trip-planner.zip](trip-planner.zip)** from this page.
+1. Download **[trip-planner.zip](trip-planner.zip)** from this page. Keep it zipped.
 2. In Claude, open **Customize**, then **Skills**.
 3. Click **+**, then **Create skill**, then **Upload a skill**.
 4. Choose the zip file.
-5. Start a new chat and describe your trip.
+5. Open a new chat, type `/` and pick **trip-planner** from the list. You can also skip that and just describe your trip. The planner starts on its own when you talk about a trip.
+6. Describe your trip: where, when, who's coming, kids' ages and your budget. If you haven't picked a destination, it can help with that too.
 
-### ChatGPT, or any other AI chat
+### ChatGPT
+
+1. Download **[trip-planner.zip](trip-planner.zip)** from this page. Keep it zipped.
+2. Open ChatGPT and go to **Skills**, then **Add**, then **Upload from your computer**, and select the zip.
+3. Once it's installed, open a new chat, type `$trip` and select **Trip Planner**.
+4. Describe your trip: where, when, who's coming, kids' ages and your budget. If you haven't picked a destination, it can help with that too.
+
+If it doesn't appear, quit and reopen the app, then try again.
+
+### No Skills option, or another AI chat
+
+Use the copy-paste version. It has the same rules as one block of text.
 
 1. Open **[copy-paste-prompt.md](copy-paste-prompt.md)**.
 2. Copy all of it.
 3. Paste it into a new chat and add your trip at the bottom.
 
-This version has no install. Copy it from here each time and you always have the latest.
+This version has no install. Copy it from here each time and you always have the latest. It doesn't include the tested trip cards or the tracker template, but it links to them.
 
 ## Tested trips
 
@@ -50,7 +62,7 @@ The cards are snapshots. Prices, opening dates and booking rules change every ye
 
 ## Updates
 
-When a new version is published here, the planner tells you at the start of your next trip and gives you this link. To update on Claude, delete the old skill and upload the new zip.
+When a new version is published here, the planner tells you at the start of your next trip and gives you this link. To update on Claude or ChatGPT, delete the old skill and upload the new zip.
 
 | Version | Date | What changed |
 |---|---|---|
