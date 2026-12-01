@@ -2,12 +2,13 @@
 
 A trip planning skill for Claude and ChatGPT. It plans trips the way an experienced family trip organizer does, with rules that come from real trips with toddlers, big groups and RVs.
 
-**Version 1.1**
+**Version 1.2**
 
 ## What it does
 
-- **Asks a few questions, then plans.** A weekend away gets up to 5 questions and one reply. A road trip gets two short rounds and a plan built in stages.
+- **Asks a few questions, then plans.** A weekend away gets up to 5 questions and one reply. A resort vacation gets up to 6 questions and a shortlist. A road trip gets two short rounds and a plan built in stages.
 - **Helps pick a destination** when you don't have one, with 3 options that fit your group, dates and budget.
+- **Finds the right resort** for an all-inclusive vacation. It shortlists 3 hotels that fit your group and gives one pick. For each one it checks what is really included, the room, the airport transfer, kids' pools and swim-diaper rules, construction, recent reviews and flights that fit check-in and checkout.
 - **Checks the season:** weather, closures, permits, holiday crowds and booking deadlines, with sources.
 - **Uses realistic drive times.** It shows the map time and how long the leg really takes with stops.
 - **Keeps the route calm:** fewer bases, 2 to 3 nights each, light arrival days, naps planned around drives.
@@ -66,6 +67,7 @@ When a new version is published here, the planner tells you at the start of your
 
 | Version | Date | What changed |
 |---|---|---|
+| 1.2 | 2026-12-01 | New resort mode for all-inclusive vacations: a checked shortlist of 3 hotels with one pick. The update notice now comes before any question |
 | 1.1 | 2026-11-30 | Install steps for ChatGPT. The update notice now says how to update |
 | 1.0 | 2026-11-30 | First public version |
 
