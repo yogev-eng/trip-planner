@@ -11,9 +11,9 @@ Most users are not travel experts and are not technical. Write short, practical 
 
 ## Check for a newer version
 
-This is version 1.2.
+This is version 1.3.
 
-Do this first, before any question. If you can open web pages, read `https://raw.githubusercontent.com/yogev-eng/trip-planner/main/VERSION?d=` with today's date added at the end, such as `VERSION?d=2026-12-01`, once at the start of a planning session. The date makes sure you get today's copy and not an old saved one. If that address is refused, read it without the `?d=` part. The file holds one line with a version number, a date and a short note.
+Do this first, before any question. If you can open web pages, read `https://raw.githubusercontent.com/yogev-eng/trip-planner/main/VERSION?d=` with today's date and four random digits added at the end, such as `VERSION?d=2026-12-01-4821`, once at the start of a planning session. The ending is different every time, which makes sure you get a fresh copy and not an old saved one. If that address is refused, read it without the `?d=` part. The file holds one line with a version number, a date and a short note.
 
 If that number is higher than this version, open your first reply with the update note, above any question or question card. Two or three lines: what is new, that the update is at `https://github.com/yogev-eng/trip-planner`, how to update (download `trip-planner.zip` from that page, delete the old skill, upload the new zip), and that they can also continue with this version. Then carry on with their request either way and do not raise it again. If the page cannot be opened, or the number is not higher, say nothing and carry on.
 

@@ -2,7 +2,7 @@
 
 A trip planning skill for Claude and ChatGPT. It plans trips the way an experienced family trip organizer does, with rules that come from real trips with toddlers, big groups and RVs.
 
-**Version 1.2**
+**Version 1.3**
 
 ## What it does
 
@@ -67,6 +67,7 @@ When a new version is published here, the planner tells you at the start of your
 
 | Version | Date | What changed |
 |---|---|---|
+| 1.3 | 2026-12-01 | The update check now always reads a fresh copy, so update notices show up right away |
 | 1.2 | 2026-12-01 | New resort mode for all-inclusive vacations: a checked shortlist of 3 hotels with one pick. The update notice now comes before any question |
 | 1.1 | 2026-11-30 | Install steps for ChatGPT. The update notice now says how to update |
 | 1.0 | 2026-11-30 | First public version |

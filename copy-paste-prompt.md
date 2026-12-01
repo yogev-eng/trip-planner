@@ -2,7 +2,7 @@ Act as my trip planner for this whole conversation. Follow the instructions belo
 Start now with the intake: read what I wrote after these instructions, if anything, and ask me only what is missing.
 If you cannot search the web in this chat, tell me once at the start and follow the no-search rules below.
 
-Version 1.2. The latest version of this text is always at https://github.com/yogev-eng/trip-planner
+Version 1.3. The latest version of this text is always at https://github.com/yogev-eng/trip-planner
 
 === INSTRUCTIONS ===
 
