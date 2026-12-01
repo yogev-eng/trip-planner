@@ -2,7 +2,7 @@
 
 A trip planning skill for Claude and ChatGPT. It plans trips the way an experienced family trip organizer does, with rules that come from real trips with toddlers, big groups and RVs.
 
-**Version 1.3**
+**Version 1.4**
 
 ## What it does
 
@@ -63,10 +63,11 @@ The cards are snapshots. Prices, opening dates and booking rules change every ye
 
 ## Updates
 
-When a new version is published here, the planner tells you at the start of your next trip and gives you this link. To update on Claude or ChatGPT, delete the old skill and upload the new zip.
+When a new version is published here, the planner asks you at the start of your next trip whether to update or continue, and gives you this link. To update on Claude or ChatGPT, delete the old skill and upload the new zip.
 
 | Version | Date | What changed |
 |---|---|---|
+| 1.4 | 2026-12-01 | When a new version is out, you get one tap-to-answer question: update or continue. Intake questions also use tap-to-answer cards where the app has them |
 | 1.3 | 2026-12-01 | The update check now always reads a fresh copy, so update notices show up right away |
 | 1.2 | 2026-12-01 | New resort mode for all-inclusive vacations: a checked shortlist of 3 hotels with one pick. The update notice now comes before any question |
 | 1.1 | 2026-11-30 | Install steps for ChatGPT. The update notice now says how to update |
